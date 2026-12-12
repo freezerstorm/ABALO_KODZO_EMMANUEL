@@ -29,7 +29,7 @@
 ### About
 
 I study and design electrical energy systems — from power balance and network architecture to power quality and photovoltaic installations.
-Power electronics is my main technical specialization: converters are where energy systems meet control.
+Power electronics : converters are where energy systems meet control.
 I am also developing embedded systems skills to bring sensors, microcontrollers and data acquisition into electrical engineering applications, such as machine testing and monitoring.
 
 Field experience: **ONEE** (HTA distribution networks) · **OCP** (electrical machine testing and diagnostics).
@@ -42,11 +42,11 @@ Field experience: **ONEE** (HTA distribution networks) · **OCP** (electrical ma
 - Energy efficiency: load profiles, energy indicators
 - Grid-connected photovoltaic systems: sizing and simulation
 
-**🔌 Power electronics** — *specialization*
+**🔌 Power electronics** 
 - Inverters and rectifiers: design, component sizing, simulation
 - PWM control and converter switching
 
-**🧩 Embedded systems** — *complementary, in progress*
+**🧩 Embedded systems** — *Hobby, in progress*
 - Sensor acquisition with ESP32 / Arduino, Bluetooth and MQTT communication
 
 ### Selected projects
@@ -87,7 +87,7 @@ Open to PFE internship opportunities in electrical engineering, renewable energy
 ### À propos
 
 J'étudie et je conçois des systèmes d'énergie électrique — du bilan de puissance et de l'architecture des réseaux à la qualité de l'énergie et aux installations photovoltaïques.
-L'électronique de puissance est ma principale spécialisation technique : les convertisseurs sont le point de rencontre entre les systèmes d'énergie et la commande.
+L'électronique de puissance  : les convertisseurs sont le point de rencontre entre les systèmes d'énergie et la commande.
 Je développe aussi mes compétences en systèmes embarqués pour intégrer capteurs, microcontrôleurs et acquisition de données dans des applications de génie électrique, comme le test et la surveillance de machines.
 
 Expérience terrain : **ONEE** (réseaux de distribution HTA) · **OCP** (essais et diagnostic de machines électriques).
@@ -100,11 +100,11 @@ Expérience terrain : **ONEE** (réseaux de distribution HTA) · **OCP** (essais
 - Efficacité énergétique : profils de charge, indicateurs énergétiques
 - Systèmes photovoltaïques raccordés au réseau : dimensionnement et simulation
 
-**🔌 Électronique de puissance** — *spécialisation*
+**🔌 Électronique de puissance**
 - Onduleurs et redresseurs : conception, dimensionnement des composants, simulation
 - Commande MLI (PWM) et commutation des convertisseurs
 
-**🧩 Systèmes embarqués** — *complémentaire, en cours de développement*
+**🧩 Systèmes embarqués** — *Un hobby, en cours de développement*
 - Acquisition de capteurs avec ESP32 / Arduino, communication Bluetooth et MQTT
 
 ### Projets sélectionnés
