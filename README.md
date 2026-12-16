@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/kodzo-emmanuel-abalo-858aaa332"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://manu-innovare.42web.io"><img src="https://img.shields.io/badge/Portfolio-222222?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://freezerstorm.github.io/electrical-engineering-portfolio/"><img src="https://img.shields.io/badge/Portfolio-222222?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="mailto:work.akemmanuel24@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
@@ -73,7 +73,7 @@ Field experience: **ONEE** (HTA distribution networks) · **OCP** (electrical ma
 ### Contact
 
 Open to PFE internship opportunities in electrical engineering, renewable energy and power systems.
-📧 work.akemmanuel24@gmail.com · 💼 [LinkedIn](https://linkedin.com/in/kodzo-emmanuel-abalo-858aaa332) · 🌐 [Portfolio](https://manu-innovare.42web.io)
+📧 work.akemmanuel24@gmail.com · 💼 [LinkedIn](https://linkedin.com/in/kodzo-emmanuel-abalo-858aaa332) · 🌐 [Portfolio](https://freezerstorm.github.io/electrical-engineering-portfolio/)
 
 </details>
 
@@ -131,6 +131,6 @@ Expérience terrain : **ONEE** (réseaux de distribution HTA) · **OCP** (essais
 ### Contact
 
 Ouvert aux opportunités de stage PFE en génie électrique, énergies renouvelables et systèmes de puissance.
-📧 work.akemmanuel24@gmail.com · 💼 [LinkedIn](https://linkedin.com/in/kodzo-emmanuel-abalo-858aaa332) · 🌐 [Portfolio](https://manu-innovare.42web.io)
+📧 work.akemmanuel24@gmail.com · 💼 [LinkedIn](https://linkedin.com/in/kodzo-emmanuel-abalo-858aaa332) · 🌐 [Portfolio](https://freezerstorm.github.io/electrical-engineering-portfolio/)
 
 </details>
